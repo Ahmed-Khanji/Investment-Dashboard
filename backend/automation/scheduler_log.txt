@@ -849,3 +849,5 @@
 [2026-12-30 23:16:01.779451] Error: No balance returned
 [2026-12-31 19:16:30.266755] Adding balance for 2026-12-31
 [2026-12-31 19:16:34.367778] Error: No balance returned
+[2027-01-01 19:15:32.626194] Adding balance for 2027-01-01
+[2027-01-01 19:15:36.746735] Error: No balance returned
